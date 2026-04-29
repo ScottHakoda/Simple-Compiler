@@ -1,0 +1,54 @@
+void main()
+{
+    int a;
+    int b;
+    int c;
+    int d;
+    int result;
+    int counter;
+
+    a = 10;
+    b = 3;
+
+    int x;
+    x = 1;
+    cout << 23 << x+2 << endl << endl << x*3+1 << endl ; // prints 23, x+2=3, newline, newline, x*3+1=4, newline
+
+    int y;
+    y = 1;
+    cout << y << endl; // prints 1
+    y += 10;
+    cout << y; // prints 11
+    y -= 5;
+    cout << y;
+
+    // Arithmetic
+    c = (a + b) * (a - b);
+    d = a / b;
+    cout << c; // should print 91
+    cout << d; // should print 3
+
+    // Relational
+    if ((a > b) && (b != 0)) {
+        result = a + b;
+        cout << result; // should print 13
+    }
+
+    if ((a < b) || (b >= 3))
+        cout << b; // should print 3
+
+    if (c == 91) {
+        cout << 100; // should print 100
+    }
+
+    if (d <= 3) {
+        cout << 200; // should print 200
+    }
+
+    // While loop
+    counter = 0;
+    while (counter < 4) {
+        cout << counter; // should print 0, then 1, then 2, then 3
+        counter = counter + 1;
+    }
+}
